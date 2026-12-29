@@ -5,13 +5,14 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "build-prod": "ng build --configuration production --aot --buildOptimizer",
+    "build-prod": "ng build --configuration production",
     "bundle-report": "webpack-bundle-analyzer dist/stats.json",
-    "app-build": "ng build --configuration production --aot --buildOptimizer",
+    "app-build": "ng build --configuration production",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "format:write": "prettier --write \"src/**/*{.ts,.json,.css,.scss,.html}\""
+    "format:write": "prettier --write \"src/**/*{.ts,.json,.css,.scss,.html}\"",
+    "deploy": "ng build --configuration production && npx -y -p node@22 -p wrangler@4 wrangler deploy"
   },
   "private": true,
   "dependencies": {

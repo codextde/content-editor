@@ -1,0 +1,14 @@
+{
+  "name": "content-editor",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "content-editor.codext.de", "custom_domain": true }],
+  "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
