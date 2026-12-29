@@ -8,3 +8,8 @@ Something like Elementor but not yet.
 
 With Monaco Editor
 ![image](https://user-images.githubusercontent.com/19570043/152224304-cc74cc7e-a485-4058-82de-77e1608abfae.png)
+
+## Hosting
+
+Live at https://content-editor.codext.de on Cloudflare Workers (static files, `wrangler.jsonc`).
+Publish with `yarn deploy` on Node 18. Nothing is published on a push.

@@ -24,6 +24,7 @@
             "tsConfig": "tsconfig.app.json",
             "assets": [
               "src/assets",
+              "src/_headers",
               {
                 "glob": "**/*",
                 "input": "./node_modules/npm-font-open-sans/fonts",
